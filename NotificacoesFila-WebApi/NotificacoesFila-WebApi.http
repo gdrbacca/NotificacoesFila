@@ -1,0 +1,6 @@
+@NotificacoesFila_WebApi_HostAddress = http://localhost:5095
+
+GET {{NotificacoesFila_WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

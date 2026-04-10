@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/App/">
+    <Project Path="NotificacoesFila-WebApi/NotificacoesFila-WebApi.csproj" />
+  </Folder>
+  <Folder Name="/Modulos-Notificacoes/" />
+  <Folder Name="/Modulos-Notificacoes/Dominio/">
+    <Project Path="Notificacoes.Dominio.Mediador/Notificacoes.Dominio.Mediador.csproj" />
+    <Project Path="Notificacoes.Dominio.Servicos/Notificacoes.Dominio.Servicos.csproj" />
+    <Project Path="Notificacoes.Dominio/Notificacoes.Dominio.csproj" />
+  </Folder>
+  <Folder Name="/Modulos-Notificacoes/Infra/">
+    <Project Path="Notificacoes.Infra.Database/Notificacoes.Infra.Database.csproj" />
+  </Folder>
+  <Folder Name="/Modulos-Shared/">
+    <Project Path="Shared.Dominio/Shared.Dominio.csproj" Id="2fa1fd9c-a1e6-4ecf-99bc-8fc1c76b9c9d" />
+  </Folder>
+  <Folder Name="/Worker/">
+    <Project Path="Notificacoes.Worker/Notificacoes.Worker.csproj" Id="b53371df-449a-4ddb-a2f6-7e83e0b45e93" />
+  </Folder>
+</Solution>
